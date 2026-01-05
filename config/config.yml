@@ -1,0 +1,83 @@
+title: "Mudra's Dev Dashboard 🚀"
+subtitle: "Self-Hosted • Dockerized • DevOps Ready"
+
+header: true
+footer: false
+
+theme: default
+
+colors:
+  light:
+    highlight-primary: "#4f46e5"
+    highlight-secondary: "#6366f1"
+    highlight-hover: "#4338ca"
+    background: "#f9fafb"
+    card-background: "#ffffff"
+    text: "#111827"
+    text-header: "#111827"
+
+  dark:
+    highlight-primary: "#6366f1"
+    highlight-secondary: "#818cf8"
+    highlight-hover: "#a5b4fc"
+    background: "#0f172a"
+    card-background: "#1e293b"
+    text: "#e5e7eb"
+    text-header: "#f9fafb"
+
+services:
+  - name: "🎬 Media"
+    icon: "fas fa-play-circle"
+    items:
+      - name: "YouTube"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/youtube.png"
+        url: "https://youtube.com"
+
+      - name: "Netflix"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/netflix.png"
+        url: "https://netflix.com"
+
+      - name: "Spotify"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/spotify.png"
+        url: "https://spotify.com"
+
+  - name: "💻 Developer"
+    icon: "fas fa-code"
+    items:
+      - name: "GitHub"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/github.png"
+        url: "https://github.com"
+
+      - name: "VS Code"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/visual-studio-code.png"
+        url: "https://code.visualstudio.com"
+
+      - name: "Stack Overflow"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/stack-overflow.png"
+        url: "https://stackoverflow.com"
+
+  - name: "🌐 Social"
+    icon: "fas fa-users"
+    items:
+      - name: "LinkedIn"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/linkedin.png"
+        url: "https://linkedin.com"
+
+      - name: "Twitter (X)"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/twitter.png"
+        url: "https://twitter.com"
+
+  - name: "☁️ DevOps & Cloud"
+    icon: "fas fa-cloud"
+    items:
+      - name: "Docker"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/docker.png"
+        url: "https://www.docker.com"
+
+      - name: "AWS"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/aws.png"
+        url: "https://aws.amazon.com"
+
+      - name: "Linux"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/linux.png"
+        url: "https://ubuntu.com"
